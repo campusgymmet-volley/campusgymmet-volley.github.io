@@ -408,3 +408,31 @@ main { min-height: 60vh; }
 }
 
 .form-status { color: var(--orange); font-weight: 600; min-height: 1.6em; }
+
+/* Teams dropdown */
+.dropdown { position: relative; }
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -14px;
+  flex-direction: column;
+  min-width: 150px;
+  padding: 8px 0;
+  background: var(--black);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--orange);
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu { display: flex; }
+
+.dropdown-menu a { padding: 6px 14px; }
+
+/* Team pages */
+.lead-text { font-size: 1.2rem; max-width: 700px; }
+.team-facts { margin: 28px 0 32px; }
+.team .link { display: inline-block; margin-top: 4px; }
+
+.lead-text + .btn { margin-top: 16px; }
