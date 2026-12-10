@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Join us | Campusgymmet Volley</title>
+  <title data-en="Join us | Campusgymmet Volley">Gå med | Campusgymmet Volley</title>
   <link rel="icon" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
 
@@ -19,17 +20,21 @@
         <span>Campusgymmet <b>Volley</b></span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="about.html">About</a>
+        <a href="about.html"><span class="sv">Om oss</span><span class="en">About</span></a>
         <div class="dropdown">
-          <a href="teams.html">Teams</a>
+          <a href="teams.html"><span class="sv">Lag</span><span class="en">Teams</span></a>
           <div class="dropdown-menu">
             <a href="vikings.html">Vikings</a>
             <a href="knights.html">Knights</a>
           </div>
         </div>
-        <a href="training.html">Training</a>
-        <a href="sponsor.html">Sponsor</a>
-        <a class="btn btn-small" href="join.html">Join us</a>
+        <a href="training.html"><span class="sv">Träning</span><span class="en">Training</span></a>
+        <a href="sponsor.html"><span class="sv">Sponsorer</span><span class="en">Sponsor</span></a>
+        <a class="btn btn-small" href="join.html"><span class="sv">Gå med</span><span class="en">Join us</span></a>
+        <div class="lang">
+          <button type="button" class="flag" data-lang="sv" aria-label="Svenska"><svg viewBox="0 0 16 10" width="28" height="18" aria-hidden="true"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC00"/><rect y="4" width="16" height="2" fill="#FECC00"/></svg></button>
+          <button type="button" class="flag" data-lang="en" aria-label="English"><svg viewBox="0 0 60 30" width="28" height="18" aria-hidden="true"><clipPath id="uk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg></button>
+        </div>
       </nav>
     </div>
   </header>
@@ -38,7 +43,7 @@
 
     <section class="page-head">
       <div class="wrap">
-        <h1>Join us</h1>
+        <h1><span class="sv">Gå med</span><span class="en">Join us</span></h1>
       </div>
     </section>
 
@@ -46,71 +51,70 @@
       <div class="wrap join-grid">
 
         <form class="form" id="join-form">
-          <h2>Register your interest</h2>
-          <p>Fill in the form and we will get back to you.</p>
+          <h2><span class="sv">Anmäl ditt intresse</span><span class="en">Register your interest</span></h2>
+          <p><span class="sv">Fyll i formuläret så hör vi av oss.</span><span class="en">Fill in the form and we will get back to you.</span></p>
 
           <div class="field">
-            <label for="name">Full name *</label>
+            <label for="name"><span class="sv">Fullständigt namn *</span><span class="en">Full name *</span></label>
             <input id="name" name="name" type="text" autocomplete="name" required>
           </div>
 
           <div class="field">
-            <label for="email">Email *</label>
+            <label for="email"><span class="sv">E-post *</span><span class="en">Email *</span></label>
             <input id="email" name="email" type="email" autocomplete="email" required>
           </div>
 
           <div class="field">
-            <label for="phone">Phone</label>
+            <label for="phone"><span class="sv">Telefon</span><span class="en">Phone</span></label>
             <input id="phone" name="phone" type="tel" autocomplete="tel">
           </div>
 
           <div class="field-row">
             <div class="field">
-              <label for="experience">Experience</label>
+              <label for="experience"><span class="sv">Erfarenhet</span><span class="en">Experience</span></label>
               <select id="experience" name="experience">
-                <option>Beginner</option>
-                <option>Some experience</option>
-                <option>Played in a club</option>
-                <option>Played at a high level</option>
+                <option value="Beginner" data-en="Beginner">Nybörjare</option>
+                <option value="Some experience" data-en="Some experience">Viss erfarenhet</option>
+                <option value="Played in a club" data-en="Played in a club">Har spelat i klubb</option>
+                <option value="Played at a high level" data-en="Played at a high level">Har spelat på hög nivå</option>
               </select>
             </div>
 
             <div class="field">
               <label for="position">Position</label>
               <select id="position" name="position">
-                <option>Not sure</option>
-                <option>Setter</option>
-                <option>Outside hitter</option>
-                <option>Opposite</option>
-                <option>Middle blocker</option>
-                <option>Libero</option>
+                <option value="Not sure" data-en="Not sure">Vet inte</option>
+                <option value="Setter" data-en="Setter">Passare</option>
+                <option value="Outside hitter" data-en="Outside hitter">Vänsterspiker</option>
+                <option value="Opposite" data-en="Opposite">Diagonal</option>
+                <option value="Middle blocker" data-en="Middle blocker">Center</option>
+                <option value="Libero" data-en="Libero">Libero</option>
               </select>
             </div>
           </div>
 
           <div class="field">
-            <label for="message">Message</label>
+            <label for="message"><span class="sv">Meddelande</span><span class="en">Message</span></label>
             <textarea id="message" name="message" rows="4"></textarea>
           </div>
 
-          <button class="btn" type="submit" id="join-send">Send</button>
+          <button class="btn" type="submit" id="join-send"><span class="sv">Skicka</span><span class="en">Send</span></button>
           <p class="form-status" id="join-status" role="status"></p>
-          <p class="small">We only use your details to contact you about joining the club.</p>
+          <p class="small"><span class="sv">Vi använder bara dina uppgifter för att kontakta dig om att gå med i klubben.</span><span class="en">We only use your details to contact you about joining the club.</span></p>
         </form>
 
         <aside class="contact-box">
-          <h2>Contact</h2>
-          <p>You can also write to us directly.</p>
+          <h2><span class="sv">Kontakt</span><span class="en">Contact</span></h2>
+          <p><span class="sv">Du kan också skriva direkt till oss.</span><span class="en">You can also write to us directly.</span></p>
           <p><a class="link" href="mailto:volley@campusgymmet.se">volley@campusgymmet.se</a></p>
 
-          <h3>Where we train</h3>
+          <h3><span class="sv">Här tränar vi</span><span class="en">Where we train</span></h3>
           <p>Gymnastik- och Idrottshuset<br>Fakultetsgatan 1<br>701 82 Örebro</p>
-          <p><a class="link" href="training.html">Training times and map</a></p>
+          <p><a class="link" href="training.html"><span class="sv">Träningstider och karta</span><span class="en">Training times and map</span></a></p>
         </aside>
 
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
@@ -119,7 +123,7 @@
         <img src="logo.png" alt="" width="36" height="36">
         <span>Campusgymmet <b>Volley</b></span>
       </div>
-      <p class="small">Örebro, Sweden</p>
+      <p class="small"><span class="sv">Örebro, Sverige</span><span class="en">Örebro, Sweden</span></p>
     </div>
   </footer>
 
@@ -131,18 +135,19 @@
       var form = event.target;
       var button = document.getElementById("join-send");
       var status = document.getElementById("join-status");
+      var en = document.documentElement.classList.contains("lang-en");
       button.disabled = true;
-      status.textContent = "Sending...";
+      status.textContent = en ? "Sending..." : "Skickar...";
       fetch(SHEET_URL, {
         method: "POST",
         mode: "no-cors",
         body: new URLSearchParams(new FormData(form))
       }).then(function () {
         form.reset();
-        status.textContent = "Thank you! We have received your registration.";
+        status.textContent = en ? "Thank you! We have received your registration." : "Tack! Vi har tagit emot din anmälan.";
         button.disabled = false;
       }).catch(function () {
-        status.textContent = "Something went wrong. Please email us at volley@campusgymmet.se.";
+        status.textContent = en ? "Something went wrong. Please email us at volley@campusgymmet.se." : "Något gick fel. Mejla oss på volley@campusgymmet.se.";
         button.disabled = false;
       });
     });

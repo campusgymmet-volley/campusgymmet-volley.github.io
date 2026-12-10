@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About us | Campusgymmet Volley</title>
+  <title data-en="About us | Campusgymmet Volley">Om oss | Campusgymmet Volley</title>
   <link rel="icon" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
 
@@ -19,17 +20,21 @@
         <span>Campusgymmet <b>Volley</b></span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a class="active" href="about.html">About</a>
+        <a class="active" href="about.html"><span class="sv">Om oss</span><span class="en">About</span></a>
         <div class="dropdown">
-          <a href="teams.html">Teams</a>
+          <a href="teams.html"><span class="sv">Lag</span><span class="en">Teams</span></a>
           <div class="dropdown-menu">
             <a href="vikings.html">Vikings</a>
             <a href="knights.html">Knights</a>
           </div>
         </div>
-        <a href="training.html">Training</a>
-        <a href="sponsor.html">Sponsor</a>
-        <a class="btn btn-small" href="join.html">Join us</a>
+        <a href="training.html"><span class="sv">Träning</span><span class="en">Training</span></a>
+        <a href="sponsor.html"><span class="sv">Sponsorer</span><span class="en">Sponsor</span></a>
+        <a class="btn btn-small" href="join.html"><span class="sv">Gå med</span><span class="en">Join us</span></a>
+        <div class="lang">
+          <button type="button" class="flag" data-lang="sv" aria-label="Svenska"><svg viewBox="0 0 16 10" width="28" height="18" aria-hidden="true"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC00"/><rect y="4" width="16" height="2" fill="#FECC00"/></svg></button>
+          <button type="button" class="flag" data-lang="en" aria-label="English"><svg viewBox="0 0 60 30" width="28" height="18" aria-hidden="true"><clipPath id="uk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg></button>
+        </div>
       </nav>
     </div>
   </header>
@@ -38,22 +43,21 @@
 
     <section class="page-head">
       <div class="wrap">
-        <h1>About us</h1>
+        <h1><span class="sv">Om oss</span><span class="en">About us</span></h1>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap about-grid">
         <div>
-          <h2>Who are we?</h2>
-          <p>Campusgymmet Volley is a volleyball club in Örebro. We train, play matches and have fun together.</p>
-          <p>We are always happy to meet new players. If you want to play with us, come and say hello.</p>
-          <a class="btn" href="join.html">Join us</a>
+          <h2><span class="sv">Vilka är vi?</span><span class="en">Who are we?</span></h2>
+          <p><span class="sv">Campusgymmet Volley är en volleybollklubb i Örebro. Vi tränar, spelar matcher och har roligt tillsammans.</span><span class="en">Campusgymmet Volley is a volleyball club in Örebro. We train, play matches and have fun together.</span></p>
+          <p><span class="sv">Vi välkomnar alltid nya spelare. Vill du spela med oss? Kom förbi och säg hej.</span><span class="en">We are always happy to meet new players. If you want to play with us, come and say hello.</span></p>
+          <a class="btn" href="join.html"><span class="sv">Gå med</span><span class="en">Join us</span></a>
         </div>
-        <img class="team-photo" src="team.png" alt="The Campusgymmet Volley team">
+        <img class="team-photo" src="team.png" alt="Campusgymmet Volley">
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
@@ -62,7 +66,7 @@
         <img src="logo.png" alt="" width="36" height="36">
         <span>Campusgymmet <b>Volley</b></span>
       </div>
-      <p class="small">Örebro, Sweden</p>
+      <p class="small"><span class="sv">Örebro, Sverige</span><span class="en">Örebro, Sweden</span></p>
     </div>
   </footer>
 

@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sponsor us | Campusgymmet Volley</title>
+  <title data-en="Sponsor us | Campusgymmet Volley">Sponsra oss | Campusgymmet Volley</title>
   <link rel="icon" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
 
@@ -19,17 +20,21 @@
         <span>Campusgymmet <b>Volley</b></span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="about.html">About</a>
+        <a href="about.html"><span class="sv">Om oss</span><span class="en">About</span></a>
         <div class="dropdown">
-          <a href="teams.html">Teams</a>
+          <a href="teams.html"><span class="sv">Lag</span><span class="en">Teams</span></a>
           <div class="dropdown-menu">
             <a href="vikings.html">Vikings</a>
             <a href="knights.html">Knights</a>
           </div>
         </div>
-        <a href="training.html">Training</a>
-        <a class="active" href="sponsor.html">Sponsor</a>
-        <a class="btn btn-small" href="join.html">Join us</a>
+        <a href="training.html"><span class="sv">Träning</span><span class="en">Training</span></a>
+        <a class="active" href="sponsor.html"><span class="sv">Sponsorer</span><span class="en">Sponsor</span></a>
+        <a class="btn btn-small" href="join.html"><span class="sv">Gå med</span><span class="en">Join us</span></a>
+        <div class="lang">
+          <button type="button" class="flag" data-lang="sv" aria-label="Svenska"><svg viewBox="0 0 16 10" width="28" height="18" aria-hidden="true"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC00"/><rect y="4" width="16" height="2" fill="#FECC00"/></svg></button>
+          <button type="button" class="flag" data-lang="en" aria-label="English"><svg viewBox="0 0 60 30" width="28" height="18" aria-hidden="true"><clipPath id="uk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg></button>
+        </div>
       </nav>
     </div>
   </header>
@@ -38,33 +43,258 @@
 
     <section class="page-head">
       <div class="wrap">
-        <h1>Sponsor us</h1>
+        <h1><span class="sv">Sponsra oss</span><span class="en">Sponsor us</span></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2><span class="sv">Våra sponsorer</span><span class="en">Our sponsors</span></h2>
+        <p><span class="sv">Tack till de företag och personer som stöttar oss.</span><span class="en">Thank you to the companies and people who support us.</span></p>
+        <div class="sponsor-wall">
+          <a class="sponsor-tile sponsor-dark" href="https://campusgymmet.se/"><img src="sponsor-campusgymmet.png" alt="Campusgymmet"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-plain">
+      <div class="wrap narrow">
+        <p class="lead-text"><span class="sv">Vi är en liten klubb och allt stöd hjälper. Bli sponsor och syns på vår webbplats, på våra matchtröjor och vid vår plan.</span><span class="en">We are a small club and every bit of support helps. Become a sponsor and be seen on our website, on our jerseys and at our court.</span></p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <h2><span class="sv">Våra paket</span><span class="en">Our packages</span></h2>
+        <p><span class="sv">Alla priser gäller per säsong. Tröjloggor trycks på båda lagens matchtröjor.</span><span class="en">All prices are per season. Jersey logos are printed on the jerseys of both teams.</span></p>
+        <div class="packages">
+          <article class="package">
+            <h3><span class="sv">Supporter</span><span class="en">Supporter</span></h3>
+            <p class="price">500 kr <span class="per"><span class="sv">per säsong</span><span class="en">per season</span></span></p>
+            <ul>
+              <li><span class="sv">Ditt namn på vår webbplats</span><span class="en">Your name on our website</span></li>
+              <li><span class="sv">Ett tackinlägg på Instagram</span><span class="en">A thank-you post on Instagram</span></li>
+            </ul>
+          </article>
+          <article class="package">
+            <h3><span class="sv">Brons</span><span class="en">Bronze</span></h3>
+            <p class="price">1 500 kr <span class="per"><span class="sv">per säsong</span><span class="en">per season</span></span></p>
+            <ul>
+              <li><span class="sv">Er logga på vår sponsorsida</span><span class="en">Your logo on our website sponsor page</span></li>
+              <li><span class="sv">Ett tackinlägg på Instagram</span><span class="en">A thank-you post on Instagram</span></li>
+            </ul>
+          </article>
+          <article class="package">
+            <h3><span class="sv">Silver</span><span class="en">Silver</span></h3>
+            <p class="price">3 000 kr <span class="per"><span class="sv">per säsong</span><span class="en">per season</span></span></p>
+            <ul>
+              <li><span class="sv">Allt i Brons</span><span class="en">Everything in Bronze</span></li>
+              <li><span class="sv">Er logga på våra träningströjor</span><span class="en">Your logo on our training shirts</span></li>
+              <li><span class="sv">Två Instagraminlägg per säsong</span><span class="en">Two Instagram posts per season</span></li>
+            </ul>
+          </article>
+          <article class="package">
+            <h3><span class="sv">Guld</span><span class="en">Gold</span></h3>
+            <p class="price">5 000 kr <span class="per"><span class="sv">per säsong</span><span class="en">per season</span></span></p>
+            <ul>
+              <li><span class="sv">Allt i Silver</span><span class="en">Everything in Silver</span></li>
+              <li><span class="sv">Er logga på båda lagens matchtröjor (ärm eller rygg)</span><span class="en">Your logo on the match jerseys of both teams (sleeve or back)</span></li>
+              <li><span class="sv">En banderoll vid planen under hemmamatcher</span><span class="en">A banner at the court for home matches</span></li>
+              <li><span class="sv">En sponsorpresentation på vår webbplats</span><span class="en">A sponsor profile on our website</span></li>
+            </ul>
+          </article>
+          <article class="package">
+            <h3><span class="sv">Platina</span><span class="en">Platinum</span></h3>
+            <p class="price">7 000 kr <span class="per"><span class="sv">per säsong</span><span class="en">per season</span></span></p>
+            <ul>
+              <li><span class="sv">Allt i Guld</span><span class="en">Everything in Gold</span></li>
+              <li><span class="sv">Er logga på framsidan av båda lagens matchtröjor</span><span class="en">Your logo on the front of the match jerseys of both teams</span></li>
+            </ul>
+          </article>
+          <article class="package package-main">
+            <p class="team-tag"><span class="sv">Endast en plats</span><span class="en">Only one available</span></p>
+            <h3><span class="sv">Huvudsponsor</span><span class="en">Main sponsor</span></h3>
+            <p class="price">10 000 kr <span class="per"><span class="sv">per säsong</span><span class="en">per season</span></span></p>
+            <ul>
+              <li><span class="sv">Allt i Platina</span><span class="en">Everything in Platinum</span></li>
+              <li><span class="sv">Den största loggan, mitt på tröjans framsida</span><span class="en">The largest logo, in the centre of the jersey front</span></li>
+              <li><span class="sv">Er logga på vår startsida</span><span class="en">Your logo on our home page</span></li>
+              <li><span class="sv">Er logga i all klubbkommunikation</span><span class="en">Your logo in all club communication</span></li>
+            </ul>
+          </article>
+          <article class="package">
+            <h3><span class="sv">Skräddarsytt</span><span class="en">Custom</span></h3>
+            <p class="price"><span class="sv">Kontakta oss</span><span class="en">Contact us</span></p>
+            <ul>
+              <li><span class="sv">Ett paket anpassat efter er budget och ert företag</span><span class="en">A package made to fit your budget and your company</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2><span class="sv">Vart går pengarna?</span><span class="en">Where your money goes</span></h2>
+        <dl class="facts">
+          <div>
+            <dt><span class="sv">Utrustning</span><span class="en">Equipment</span></dt>
+            <dd><span class="sv">Bollar, nät och träningsutrustning.</span><span class="en">Balls, nets and training gear.</span></dd>
+          </div>
+          <div>
+            <dt><span class="sv">Halltid</span><span class="en">Court time</span></dt>
+            <dd><span class="sv">Hallhyra för träning och matcher.</span><span class="en">Hall rental for training and matches.</span></dd>
+          </div>
+          <div>
+            <dt><span class="sv">Matchavgifter</span><span class="en">Match fees</span></dt>
+            <dd><span class="sv">Serie- och domaravgifter.</span><span class="en">League and referee fees.</span></dd>
+          </div>
+          <div>
+            <dt><span class="sv">Klubbkläder</span><span class="en">Club kit</span></dt>
+            <dd><span class="sv">Matchtröjor och träningströjor.</span><span class="en">Jerseys and training shirts.</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <h2><span class="sv">Jämför paketen</span><span class="en">Compare the packages</span></h2>
+        <div class="table-scroll">
+          <table class="compare">
+            <thead>
+              <tr>
+                <td></td>
+                <th scope="col"><span class="sv">Supporter</span><span class="en">Supporter</span><br><span class="th-price">500 kr</span></th>
+                <th scope="col"><span class="sv">Brons</span><span class="en">Bronze</span><br><span class="th-price">1 500 kr</span></th>
+                <th scope="col"><span class="sv">Silver</span><span class="en">Silver</span><br><span class="th-price">3 000 kr</span></th>
+                <th scope="col"><span class="sv">Guld</span><span class="en">Gold</span><br><span class="th-price">5 000 kr</span></th>
+                <th scope="col"><span class="sv">Platina</span><span class="en">Platinum</span><br><span class="th-price">7 000 kr</span></th>
+                <th scope="col"><span class="sv">Huvudsponsor</span><span class="en">Main sponsor</span><br><span class="th-price">10 000 kr</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="sv">Namn på vår webbplats</span><span class="en">Name on our website</span></th>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Tackinlägg på Instagram</span><span class="en">Thank-you post on Instagram</span></th>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Logga på sponsorsidan</span><span class="en">Logo on website sponsor page</span></th>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Logga på träningströjor</span><span class="en">Logo on training shirts</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Två Instagraminlägg per säsong</span><span class="en">Two Instagram posts per season</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Logga på matchtröjor (ärm eller rygg)</span><span class="en">Logo on match jerseys (sleeve or back)</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Banderoll vid planen under hemmamatcher</span><span class="en">Banner at the court for home matches</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Sponsorpresentation på webbplatsen</span><span class="en">Sponsor profile on our website</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Logga på matchtröjornas framsida</span><span class="en">Logo on the front of match jerseys</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Största loggan, mitt på framsidan</span><span class="en">Largest logo, centre of the jersey front</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Logga på startsidan</span><span class="en">Logo on our home page</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="sv">Logga i all klubbkommunikation</span><span class="en">Logo in all club communication</span></th>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="no">&ndash;</td>
+                <td class="yes">&#10003;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap narrow">
-        <p>We are a small club and every bit of support helps. Sponsorship goes towards equipment, court time and match fees.</p>
-        <p>In return, we can show your company in different places, depending on the option you choose:</p>
-        <dl class="facts sponsor-options">
-          <div>
-            <dt>Website</dt>
-            <dd>Your logo on our website.</dd>
-          </div>
-          <div>
-            <dt>Jersey</dt>
-            <dd>Your logo on our team jerseys.</dd>
-          </div>
-          <div>
-            <dt>Court</dt>
-            <dd>Your banner at our training and match court.</dd>
-          </div>
-        </dl>
-        <p>Contact us for more details.</p>
-        <p class="contact-line">Email: <a class="link" href="mailto:volley@campusgymmet.se?subject=Sponsorship">volley@campusgymmet.se</a></p>
+        <h2><span class="sv">Bli sponsor</span><span class="en">Become a sponsor</span></h2>
+        <p><span class="sv">Skicka ett mejl och berätta vilket paket ni är intresserade av, så återkommer vi med mer information.</span><span class="en">Send us an email and tell us which package you are interested in. We will get back to you with the details.</span></p>
+        <p class="contact-line"><span class="sv">E-post:</span><span class="en">Email:</span> <a class="link" href="mailto:volley@campusgymmet.se?subject=Sponsorship">volley@campusgymmet.se</a></p>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
@@ -73,7 +303,7 @@
         <img src="logo.png" alt="" width="36" height="36">
         <span>Campusgymmet <b>Volley</b></span>
       </div>
-      <p class="small">Örebro, Sweden</p>
+      <p class="small"><span class="sv">Örebro, Sverige</span><span class="en">Örebro, Sweden</span></p>
     </div>
   </footer>
 
